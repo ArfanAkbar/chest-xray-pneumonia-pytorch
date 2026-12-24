@@ -26,8 +26,8 @@ Test set results (run the Colab notebook to reproduce):
 
 | Model | Accuracy | AUC | F1 (macro) | Sensitivity | Specificity |
 | --- | --- | --- | --- | --- | --- |
-| ResNet-18 | | | | | |
-| MobileNetV3-Small | | | | | |
+| ResNet-18 | 0.955 | 0.988 | 0.951 | 0.992 | 0.893 |
+| MobileNetV3-Small | 0.950 | 0.991 | 0.946 | 0.987 | 0.889 |
 
 Grad-CAM examples: `outputs/pneumoniamnist_resnet18/gradcam.png`
 
